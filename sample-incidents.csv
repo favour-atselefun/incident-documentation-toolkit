@@ -1,0 +1,9 @@
+id,date,severity,category,status,summary
+INC-001,2026-11-02,High,Phishing,Closed,User reported credential phishing email; mailbox rules checked and password reset
+INC-002,2026-11-05,Medium,Malware,Closed,Endpoint protection quarantined malicious attachment before execution
+INC-003,2026-11-09,Low,Policy,Closed,Staff member used personal cloud storage; data moved and guidance given
+INC-004,2026-11-14,High,Account compromise,Contained,Suspicious sign-in from unusual location; sessions revoked and MFA re-registered
+INC-005,2026-11-20,Medium,Phishing,Closed,Supplier impersonation email reported by finance; payment not made
+INC-006,2026-11-27,Low,Availability,Closed,VPN outage affecting remote staff for two hours
+INC-007,2026-12-03,Critical,Data exposure,Contained,Client file sent to wrong recipient; recall and risk assessment completed
+INC-008,2026-12-10,Medium,Malware,Open,Repeated detections on one laptop under investigation
